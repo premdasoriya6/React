@@ -1,0 +1,68 @@
+.pg_container {
+  max-width: 90vw;
+  width: 520px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.pg_container h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.pg_password_box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.pg_password_box input {
+  flex: 1;
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  letter-spacing: 1px; /* optional – improves readability */
+}
+
+.pg_password_box button {
+  padding: 10px 14px;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.pg_password_box button:hover {
+  background-color: #4338ca;
+}
+
+.pg_options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.pg-range input{
+    color:#1f1fb9;
+}
+
+.pg-range {
+  width: 100%;
+  transition: 0.3s;
+}
+
+.pg-range:hover{
+    transform: translateY(-3px);
+}
